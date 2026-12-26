@@ -45,6 +45,8 @@
     pkgs.tree
     pkgs.ripgrep
     pkgs.gnumake
+    
+    pkgs.google-chrome
 
     # fonts
     pkgs.nerd-fonts.jetbrains-mono
