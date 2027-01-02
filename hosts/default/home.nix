@@ -61,6 +61,9 @@
     pkgs.gotools
     pkgs.lua-language-server
 
+    # pi.dev coding agent
+    pkgs.pi-coding-agent
+
     pkgs.nodejs
 
     # nvim tree-sitter
